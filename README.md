@@ -1,4 +1,4 @@
-# SuperNewRoles
+# naturo
 自作aviutl2スクリプト置き場です
 
 いろいろと粗がありますがご容赦ください
